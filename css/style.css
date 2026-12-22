@@ -1,0 +1,8 @@
+body { margin: 0; font-family: Georgia, serif; background: #f6f1e9; color: #2f2a26; text-align: center; }
+header { background: #2f5d73; color: #fff; padding: 28px 16px; }
+header h1 { margin: 0 0 10px; font-size: 46px; }
+nav a { color: #fff; margin: 0 14px; font-size: 20px; }
+.lead { font-size: 26px; margin: 34px 16px; }
+img { max-width: 520px; width: 90%; border-radius: 14px; }
+.row { display: flex; justify-content: center; gap: 24px; flex-wrap: wrap; }
+.row img { max-width: 420px; }
